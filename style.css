@@ -1,0 +1,82 @@
+body {
+            background-image: url("portfolio background.avif");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            font-family: Arial, sans-serif;
+            color:rgb(255, 255, 255);
+            margin: 20px;
+        }
+
+        /* Main Heading */
+        h1 {
+            color: #ffffff;
+            text-align: center;
+            font-size: 40px;
+        }
+
+        /* Section Headings */
+        h2 {
+            color: #ff0000;
+            border-bottom: 2px solid #fcfcfc;
+            padding-bottom: 5px;
+        }
+
+        h3 {
+            color: #0073ff;
+        }
+
+        /* Navigation */
+        nav {
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: #0073ff;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 10px;
+        }
+
+        nav a:hover {
+            color: #FF4500;
+        }
+
+        /* Sections */
+        section {
+            background-color: rgba(0, 0, 0, 0.75);
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+        }
+
+        /* Links */
+        a {
+            color: #00b3ff;
+        }
+
+        /* Table */
+        table {
+            border-collapse: collapse;
+            width: 70%;
+        }
+
+        th {
+            background-color: #0066CC;
+            color: white;
+        }
+
+        td, th {
+            border: 1px solid white;
+            padding: 10px;
+            text-align: left;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            color: #0088ff;
+            padding: 15px;
+        }
